@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Vishakha 👋
 
-<!--
-**Vishakha61/Vishakha61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Java | JavaScript | Web Development  
+🌱 Learning Open Source | GSoC 2026 Aspirant  
 
-Here are some ideas to get you started:
+### 🔧 Skills
+- Java
+- JavaScript
+- HTML, CSS
+- Node.js, Express
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Current Focus
+- Learning open source contribution workflow
+- Making beginner-friendly PRs
+- Preparing for Google Summer of Code 2026
+
+✨ Curious learner, consistent worker, and open to collaboration.
