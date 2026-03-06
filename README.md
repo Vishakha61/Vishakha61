@@ -1,11 +1,12 @@
 ## Hi, I'm Vishakha 👋
 
 🎓 Computer Science Student  
-💻 Java | JavaScript | Web Development  
+💻 C++ | Java | JavaScript | Web Development  
 🌱 Learning Open Source | GSoC 2026 Aspirant  
 
 ### 🔧 Skills
 - Java
+- C++
 - JavaScript
 - HTML, CSS
 - Node.js, Express
